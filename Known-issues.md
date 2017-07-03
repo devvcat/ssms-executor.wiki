@@ -7,7 +7,7 @@
 
 
 ### The 'ExecutorPackage' package did not load correctly
-After installation of the SSMS Executor extension on SSMS 2014/6/7, the following warning is displayed:
+After installation of the `SSMS Executor` extension on SSMS 2014/6/7, the following warning is displayed:
 
 ![](https://camo.githubusercontent.com/543f1216e56013e5f15b9f80d68206d0e2673647/687474703a2f2f646576766361742e636f6d2f73736d732d6578656375746f722f6973737565732f33302d30392d323031362d31322d30302d34362e706e67)
 
