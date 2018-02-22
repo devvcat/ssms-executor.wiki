@@ -13,6 +13,7 @@
 
 **Improvements**
 * Key mapping can be changed from `Tools/Options/Keyboard`
+* Handle batch separator in a query `GO`
 
 **Bug fixes**
 * Executor command enabled only if active document's windows is in focus
