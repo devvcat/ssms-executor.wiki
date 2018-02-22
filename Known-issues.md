@@ -1,6 +1,6 @@
 [The 'ExecutorPackage' package did not load correctly](#the-executorpackage-package-did-not-load-correctly)
 
-[Hardcoded key binding](#hardcoded-key-binding)
+[~~Hardcoded key binding~~](#hardcoded-key-binding)
 
 
 ***
@@ -15,3 +15,13 @@ After installation of the `SSMS Executor` extension on SSMS 2014/6/7, the follow
 
 ### Hardcoded key binding
 * Change the key binding in `ExecutorPackage.vsct' and re-compile the project
+* Key mapping can now be changed from `Tools/Options/Keyboard`
+
+Search for commands:
+
+```
+Tools.ExecuteStatement
+Tools.ExecuteInnerStatement
+```
+
+Make sure to assign the new shortcuts in `SQL Query Editor`
