@@ -6,6 +6,16 @@
 
 **Bug fixes**
 
+# Release 2.0.2-alpha (Feb 22, 2017)
+
+**New features**
+* Added new command `Execute Inner Statement`
+
+**Improvements**
+* Key mapping can be changed from `Tools/Options/Keyboard`
+
+**Bug fixes**
+* Executor command enabled only if active document's windows is in focus
 
 # Release 2.0.1-alpha (July 3, 2017)
 
