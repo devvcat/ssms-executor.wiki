@@ -6,6 +6,15 @@
 
 **Bug fixes**
 
+# Release 2.0.3-alpha (Jan 15, 2019)
+
+**New features**
+* Support for SSMS 18.x (2019)
+
+**Improvements**
+
+**Bug fixes**
+
 # Release 2.0.2-alpha (Feb 22, 2017)
 
 **New features**
