@@ -9,13 +9,15 @@
 ### The 'ExecutorPackage' package did not load correctly
 After installation of the `SSMS Executor` extension on SSMS 2014/6/7, the following warning is displayed:
 
-![](https://camo.githubusercontent.com/543f1216e56013e5f15b9f80d68206d0e2673647/687474703a2f2f646576766361742e636f6d2f73736d732d6578656375746f722f6973737565732f33302d30392d323031362d31322d30302d34362e706e67)
+![image](https://user-images.githubusercontent.com/16592863/220280879-7b47b7ce-a296-47e3-b376-327bc594ae7b.png)
 
 * Click 'No' and restart SSMS
 
 ### Hardcoded key binding
-* Change the key binding in `ExecutorPackage.vsct' and re-compile the project
+* ~~Change the key binding in `ExecutorPackage.vsct' and re-compile the project~~
 * Key mapping can now be changed from `Tools/Options/Keyboard`
+
+![image](https://user-images.githubusercontent.com/16592863/220279759-60e717f6-a89a-48a2-837c-558967a81720.png)
 
 Search for commands:
 
@@ -24,4 +26,4 @@ Tools.ExecuteStatement
 Tools.ExecuteInnerStatement
 ```
 
-Make sure to assign the new shortcuts in `SQL Query Editor`
+Make sure to assign the new shortcuts in `SQL Query Editor` space.
